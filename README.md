@@ -144,34 +144,6 @@ print(me.mindset())
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats-salesp07.vercel.app/api?username=shivanshdubeytech&show_icons=true&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&bg_color=0d1117&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-&nbsp;&nbsp;
-<img height="175" src="https://streak-stats.demolab.com/?user=shivanshdubeytech&theme=tokyonight&hide_border=true&background=0d1117&fire=a855f7&ring=7c3aed&currStreakLabel=a855f7&sideNums=e2e8f0&sideLabels=64748b&dates=94a3b8" alt="GitHub Streak" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=shivanshdubeytech&layout=compact&theme=tokyonight&hide_border=true&title_color=a855f7&text_color=e2e8f0&bg_color=0d1117&langs_count=8" alt="Top Languages" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shivanshdubeytech&theme=tokyonight" alt="GitHub Activity Summary" />
-
-</div>
-
----
-
 ## 🚀 Featured Projects
 
 <div align="center">
