@@ -162,3 +162,29 @@ A medical AI application combining RAG with deterministic processing to provide 
 | 🩺 | **[ClinIQ](https://github.com/shivanshdubeytech/ClinIQ)** | Evidence-grounded medical Q&A & deterministic lab report analysis | `Python` `Flask` `LLaMA 3.1` `ChromaDB` | [Live](https://cliniq-1-dbd7.onrender.com) · [Repo](https://github.com/shivanshdubeytech/ClinIQ) |
 | 🧬 | **[BioMap](https://github.com/shivanshdubeytech/BioMap)** | Python project on GitHub | `Python` | [Repo](https://github.com/shivanshdubeytech/BioMap) |
 | 🏋️ | **[MDFitness](https://github.com/shivanshdubeytech/MDFitness)** | Modern production-grade health & fitness club web application | `HTML` `CSS` `JavaScript` | [Repo](https://github.com/shivanshdubeytech/MDFitness) |
+
+---
+
+## 🧠 Areas of Interest
+- Artificial Intelligence & Machine Learning
+- Generative AI and LLM applications
+- Retrieval-Augmented Generation (RAG)
+- Data Science and Analytics
+- Scientific Computing
+- Applied AI Research
+
+---
+
+## 🤝 Let's Connect
+
+Open to AI/ML internships, research opportunities, collaborations and building interesting things with other developers.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivanshdubeytech)
+
+<br/>
+
+> **Learn deeply. Build consistently. Stay curious.**
+
+</div>
