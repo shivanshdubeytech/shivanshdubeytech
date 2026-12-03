@@ -1,22 +1,6 @@
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e40af,100:0f172a&height=200&section=header&text=Shivansh%20Dubey&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20%26%20Data%20Science%20Student%20%7C%20AI%2FML%20Enthusiast%20%7C%20Developer&descAlignY=60&descAlign=50&descSize=18&descColor=c4b5fd" />
-</div>
+# Hey, I'm Shivansh Dubey 👋
 
-<div align="center">
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=800&amp;color=A855F7&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Computer+Science+%26+Data+Science+Student;AI%2FML+%26+RAG+Application+Developer;Building+ClinIQ+%7C+Mumbai%2C+India;Learn.+Experiment.+Build.+Repeat." alt="Typing SVG" /></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-[![Profile Views](https://komarev.com/ghpvc/?username=shivanshdubeytech&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/shivanshdubeytech)
-[![Followers](https://img.shields.io/github/followers/shivanshdubeytech?style=for-the-badge&color=10b981&label=FOLLOWERS)](https://github.com/shivanshdubeytech?tab=followers)
-![Location](https://img.shields.io/badge/📍-Mumbai%2C%20India-f59e0b?style=for-the-badge)
-
-</div>
+**Computer Science & Data Science Student | AI/ML Enthusiast | Developer**
 
 ---
 
@@ -178,31 +162,3 @@ A medical AI application combining RAG with deterministic processing to provide 
 | 🩺 | **[ClinIQ](https://github.com/shivanshdubeytech/ClinIQ)** | Evidence-grounded medical Q&A & deterministic lab report analysis | `Python` `Flask` `LLaMA 3.1` `ChromaDB` | [Live](https://cliniq-1-dbd7.onrender.com) · [Repo](https://github.com/shivanshdubeytech/ClinIQ) |
 | 🧬 | **[BioMap](https://github.com/shivanshdubeytech/BioMap)** | Python project on GitHub | `Python` | [Repo](https://github.com/shivanshdubeytech/BioMap) |
 | 🏋️ | **[MDFitness](https://github.com/shivanshdubeytech/MDFitness)** | Modern production-grade health & fitness club web application | `HTML` `CSS` `JavaScript` | [Repo](https://github.com/shivanshdubeytech/MDFitness) |
-
----
-
-## 🧠 Areas of Interest
-- Artificial Intelligence & Machine Learning
-- Generative AI and LLM applications
-- Retrieval-Augmented Generation (RAG)
-- Data Science and Analytics
-- Scientific Computing
-- Applied AI Research
-
----
-
-## 🤝 Let's Connect
-
-Open to AI/ML internships, research opportunities, collaborations and building interesting things with other developers.
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivanshdubeytech)
-
-<br/>
-
-> **Learn deeply. Build consistently. Stay curious.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e40af,100:7c3aed&height=120&section=footer&animation=fadeIn" />
-
-</div>
