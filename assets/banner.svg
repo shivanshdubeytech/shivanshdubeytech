@@ -1,0 +1,83 @@
+<svg width="854" height="220" viewBox="0 0 854 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shivansh Dubey — Computer Science &amp; Data Science Student | AI/ML Enthusiast | Developer">
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 56px;
+      font-weight: 700;
+      fill: #ffffff;
+      letter-spacing: -0.5px;
+      animation: fadeSlideUp 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .tagline {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16.5px;
+      font-weight: 500;
+      fill: #ffffff;
+      fill-opacity: 0.92;
+      letter-spacing: 0.2px;
+      opacity: 0;
+      animation: fadeSlideUp 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+    }
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e5e10">
+        <animate attributeName="stop-color" values="#9e5e10;#b46914;#8c4f12;#9e5e10" dur="14s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="52%" stop-color="#7c2d5c">
+        <animate attributeName="stop-color" values="#7c2d5c;#8c3368;#6d2864;#7c2d5c" dur="14s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#5a185e">
+        <animate attributeName="stop-color" values="#5a185e;#6d1d75;#4b1457;#5a185e" dur="14s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.28" />
+    </filter>
+  </defs>
+
+  <g>
+    <path d="M0 0 L0 155 Q213.5 188 427 160 T854 178 L854 0 Z" fill="url(#bannerGrad)" opacity="0.55">
+      <animate
+        attributeName="d"
+        dur="18s"
+        repeatCount="indefinite"
+        calcMode="spline"
+        keyTimes="0;0.333;0.667;1"
+        keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"
+        values="M0 0 L0 155 Q213.5 188 427 160 T854 178 L854 0 Z;
+                M0 0 L0 172 Q213.5 150 427 175 T854 152 L854 0 Z;
+                M0 0 L0 162 Q213.5 190 427 154 T854 176 L854 0 Z;
+                M0 0 L0 155 Q213.5 188 427 160 T854 178 L854 0 Z" />
+    </path>
+    <path d="M0 0 L0 168 Q213.5 142 427 170 T854 156 L854 0 Z" fill="url(#bannerGrad)" opacity="0.55">
+      <animate
+        attributeName="d"
+        dur="22s"
+        repeatCount="indefinite"
+        calcMode="spline"
+        keyTimes="0;0.333;0.667;1"
+        keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"
+        begin="-7s"
+        values="M0 0 L0 168 Q213.5 142 427 170 T854 156 L854 0 Z;
+                M0 0 L0 152 Q213.5 185 427 152 T854 180 L854 0 Z;
+                M0 0 L0 176 Q213.5 156 427 178 T854 150 L854 0 Z;
+                M0 0 L0 168 Q213.5 142 427 170 T854 156 L854 0 Z" />
+    </path>
+  </g>
+
+  <text x="50%" y="39%" text-anchor="middle" dominant-baseline="middle" class="title" filter="url(#textShadow)">Shivansh Dubey</text>
+  <text x="50%" y="62%" text-anchor="middle" dominant-baseline="middle" class="tagline" filter="url(#textShadow)">Computer Science &amp; Data Science Student | AI/ML Enthusiast | Developer</text>
+</svg>
