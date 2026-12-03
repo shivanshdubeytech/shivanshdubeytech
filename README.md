@@ -1,8 +1,8 @@
-# Hey, I'm Shivansh Dubey 👋
+<div align="center">
 
-**Computer Science & Data Science Student | AI/ML Enthusiast | Developer**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Shivansh%20Dubey&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%26%20Data%20Science%20Student%20%7C%20AI%2FML%20Enthusiast%20%7C%20Developer&descAlignY=62&descSize=17" width="100%" alt="Shivansh Dubey Banner" />
 
----
+</div>
 
 ## 👨‍💻 About Me
 
