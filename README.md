@@ -42,7 +42,8 @@ class ShivanshDubey:
         ]
 
         self.completed_projects = [
-            "ClinIQ - AI-powered Healthcare Assistant"
+            "ClinIQ - AI-powered Healthcare Assistant",
+            "ScamLens - Indian SMS & WhatsApp Scam Detector"
         ]
 
         self.current_focus = [
@@ -134,6 +135,8 @@ print(me.mindset())
 
 [![ClinIQ](https://github-readme-stats-salesp07.vercel.app/api/pin/?username=shivanshdubeytech&repo=ClinIQ&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&bg_color=0d1117)](https://github.com/shivanshdubeytech/ClinIQ)
 &nbsp;
+[![ScamLens](https://github-readme-stats-salesp07.vercel.app/api/pin/?username=shivanshdubeytech&repo=ScamLens&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&bg_color=0d1117)](https://github.com/shivanshdubeytech/ScamLens)
+<br/>
 [![BioMap](https://github-readme-stats-salesp07.vercel.app/api/pin/?username=shivanshdubeytech&repo=BioMap&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&bg_color=0d1117)](https://github.com/shivanshdubeytech/BioMap)
 &nbsp;
 [![MDFitness](https://github-readme-stats-salesp07.vercel.app/api/pin/?username=shivanshdubeytech&repo=MDFitness&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&bg_color=0d1117)](https://github.com/shivanshdubeytech/MDFitness)
@@ -157,9 +160,23 @@ A medical AI application combining RAG with deterministic processing to provide 
 
 <br/>
 
+### 🛡️ **[ScamLens](https://github.com/shivanshdubeytech/ScamLens)** — Indian Scam Message Detector ([Live Demo →](https://scamlens-v2-production.up.railway.app))
+
+An explainable machine learning web application that screens English, Hinglish, and Hindi SMS/WhatsApp messages for Indian financial fraud without storing or logging user text.
+
+- Detects fake KYC/bank alerts, electricity disconnection threats, UPI cashback lures, job traps, and customs extortion.
+- TF-IDF + Logistic Regression production pipeline achieving `0.9500` F1-score and `0.9943` ROC-AUC with `2.32 ms` CPU inference.
+- Inline word-level explainability highlighting suspicious trigger words with weight tooltips.
+- Zero-retention privacy design processing messages strictly in memory with sanitized logs.
+
+**Tech:** Python, FastAPI, Scikit-learn, React 19, Vite, Tailwind CSS, Docker, Pytest.
+
+<br/>
+
 | 🌟 | Project | Description | Stack | Links |
 |:--:|:--------|:------------|:------|:-----:|
 | 🩺 | **[ClinIQ](https://github.com/shivanshdubeytech/ClinIQ)** | Evidence-grounded medical Q&A & deterministic lab report analysis | `Python` `Flask` `LLaMA 3.1` `ChromaDB` | [Live](https://cliniq-1-dbd7.onrender.com) · [Repo](https://github.com/shivanshdubeytech/ClinIQ) |
+| 🛡️ | **[ScamLens](https://github.com/shivanshdubeytech/ScamLens)** | Explainable English, Hinglish & Hindi SMS/WhatsApp scam detector with zero data retention | `Python` `FastAPI` `React` `Scikit-learn` | [Live](https://scamlens-v2-production.up.railway.app) · [Repo](https://github.com/shivanshdubeytech/ScamLens) |
 | 🧬 | **[BioMap](https://github.com/shivanshdubeytech/BioMap)** | Python project on GitHub | `Python` | [Repo](https://github.com/shivanshdubeytech/BioMap) |
 | 🏋️ | **[MDFitness](https://github.com/shivanshdubeytech/MDFitness)** | Modern production-grade health & fitness club web application | `HTML` `CSS` `JavaScript` | [Repo](https://github.com/shivanshdubeytech/MDFitness) |
 
