@@ -134,7 +134,7 @@ print(me.mindset())
 
 <div align="center">
 
-[![ClinIQ](https://github-readme-stats-salesp07.vercel.app/api/pin/?username=shivanshdubeytech&repo=ClinIQ&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&bg_color=0d1117)](https://github.com/shivanshdubeytech/ClinIQ)
+[![ClinIQ](https://github-readme-stats-salesp07.vercel.app/api/pin/?username=shivanshdubeytech&repo=ClinIQ&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&bg_color=0d1117&v=2)](https://github.com/shivanshdubeytech/ClinIQ)
 &nbsp;
 [![ScamLens](https://github-readme-stats-salesp07.vercel.app/api/pin/?username=shivanshdubeytech&repo=ScamLens&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&bg_color=0d1117)](https://github.com/shivanshdubeytech/ScamLens)
 <br/>
