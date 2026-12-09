@@ -43,7 +43,8 @@ class ShivanshDubey:
 
         self.completed_projects = [
             "ClinIQ - AI-powered Healthcare Assistant",
-            "ScamLens - Indian SMS & WhatsApp Scam Detector"
+            "ScamLens - Indian SMS & WhatsApp Scam Detector",
+            "BioMap - Byculla Zoo Biodiversity Mapping & Web-GIS Portal"
         ]
 
         self.current_focus = [
@@ -173,11 +174,24 @@ An explainable machine learning web application that screens English, Hinglish, 
 
 <br/>
 
+### 🧬 **[BioMap](https://github.com/shivanshdubeytech/BioMap)** — Byculla Zoo Biodiversity Mapping & Web-GIS Portal ([Live Portal →](https://biomap-byculla.netlify.app))
+
+An interactive geospatial biodiversity census, acoustic microclimate study, and community ecological literacy portal for Veermata Jijabai Bhosale Botanical Udyan & Zoo (Byculla Zoo), Mumbai.
+
+- Mobile-responsive Web-GIS portal mapping GPS observations, vernacular Marathi & English names, IUCN statuses, and field voucher IDs.
+- Multi-taxa biodiversity census cataloging 42+ species across Heritage Flora, Mammalia, Aves, Reptilia, and Insecta.
+- 4-zone ecological stratification & acoustic buffering analysis (`H' = 2.68` canopy diversity, `26.3 dBA` noise attenuation).
+- Community ecological literacy field survey (`N = 84` participants) with statistical visualization charts and automated report/deck generators.
+
+**Tech:** Python, HTML, CSS, JavaScript, Matplotlib, NumPy, Netlify.
+
+<br/>
+
 | 🌟 | Project | Description | Stack | Links |
 |:--:|:--------|:------------|:------|:-----:|
-| 🩺 | **[ClinIQ](https://github.com/shivanshdubeytech/ClinIQ)** | Evidence-grounded medical Q&A & deterministic lab report analysis | `Python` `Flask` `LLaMA 3.1` `ChromaDB` | [Live](https://cliniq-1-dbd7.onrender.com) · [Repo](https://github.com/shivanshdubeytech/ClinIQ) |
+| 🩺 | **[ClinIQ](https://github.com/shivanshdubeytech/ClinIQ)** | Evidence-grounded medical Q&A, fail-closed RAG & deterministic lab report analysis | `Python` `Flask` `LLaMA 3.1` `ChromaDB` | [Live](https://cliniq-1-dbd7.onrender.com) · [Repo](https://github.com/shivanshdubeytech/ClinIQ) |
 | 🛡️ | **[ScamLens](https://github.com/shivanshdubeytech/ScamLens)** | Explainable English, Hinglish & Hindi SMS/WhatsApp scam detector with zero data retention | `Python` `FastAPI` `React` `Scikit-learn` | [Live](https://scamlens-v2-production.up.railway.app) · [Repo](https://github.com/shivanshdubeytech/ScamLens) |
-| 🧬 | **[BioMap](https://github.com/shivanshdubeytech/BioMap)** | Python project on GitHub | `Python` | [Repo](https://github.com/shivanshdubeytech/BioMap) |
+| 🧬 | **[BioMap](https://github.com/shivanshdubeytech/BioMap)** | Interactive Web-GIS biodiversity census & 4-zone acoustic microclimate portal for Byculla Zoo | `Python` `HTML` `CSS` `JavaScript` `Matplotlib` | [Live](https://biomap-byculla.netlify.app) · [Repo](https://github.com/shivanshdubeytech/BioMap) |
 | 🏋️ | **[MDFitness](https://github.com/shivanshdubeytech/MDFitness)** | Modern production-grade health & fitness club web application | `HTML` `CSS` `JavaScript` | [Repo](https://github.com/shivanshdubeytech/MDFitness) |
 
 ---
