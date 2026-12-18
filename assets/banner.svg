@@ -13,68 +13,137 @@
       <rect x="0.5" y="0.5" width="959" height="219" rx="12"/>
     </clipPath>
 
+    <!-- Shifting dark gradient background -->
     <linearGradient id="bg" x1="0" y1="0" x2="960" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0b0f17"/>
-      <stop offset="60%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#111322"/>
+      <stop offset="0%" stop-color="#070a12">
+        <animate attributeName="stop-color" values="#070a12;#0b0e1a;#080c16;#070a12" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#0d1117">
+        <animate attributeName="stop-color" values="#0d1117;#101324;#0c121e;#0d1117" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#140f26">
+        <animate attributeName="stop-color" values="#140f26;#1b1233;#0f172a;#140f26" dur="14s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
 
-    <radialGradient id="violetGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.18"/>
-      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.06"/>
+    <!-- Smooth background cursor-like spotlight glow -->
+    <radialGradient id="cursorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#6366f1" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="slateGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.07"/>
+    <radialGradient id="cyanAccent" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#a855f7"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45"/>
     </linearGradient>
 
-    <linearGradient id="arcGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.04"/>
+    <linearGradient id="ringGradA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.35"/>
     </linearGradient>
 
-    <linearGradient id="arcGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.04"/>
+    <linearGradient id="ringGradB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.08"/>
     </linearGradient>
 
     <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
     </pattern>
+
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Orbital & background spotlight paths -->
+    <path id="spotlightPath" d="M220,110 C340,45 540,175 720,95 C830,45 860,155 720,155 C540,155 360,55 220,110 Z"/>
+    <path id="orbitA" d="M 733,110 A 92,34 0 1,1 917,110 A 92,34 0 1,1 733,110"/>
+    <path id="orbitB" d="M 745,110 A 80,28 0 1,1 905,110 A 80,28 0 1,1 745,110"/>
   </defs>
 
   <g clip-path="url(#clip)">
-    <!-- Base canvas -->
+    <!-- Animated dark gradient canvas -->
     <rect width="960" height="220" fill="url(#bg)"/>
     <rect width="960" height="220" fill="url(#subtleGrid)"/>
 
-    <!-- Soft ambient lighting -->
-    <circle cx="820" cy="95" r="240" fill="url(#violetGlow)"/>
-    <circle cx="140" cy="20" r="180" fill="url(#slateGlow)"/>
+    <!-- Gliding background spotlight ("cursor glow" effect) -->
+    <circle r="210" fill="url(#cursorGlow)">
+      <animateMotion dur="18s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1">
+        <mpath href="#spotlightPath"/>
+      </animateMotion>
+    </circle>
 
-    <!-- Restrained architectural curves on the right -->
+    <!-- Secondary ambient cyan drift -->
+    <circle cx="825" cy="110" r="160" fill="url(#cyanAccent)">
+      <animate attributeName="cx" values="825;790;845;825" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="110;85;130;110" dur="11s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- 3D-projected orbital gyroscope system on the right -->
     <g fill="none">
-      <circle cx="845" cy="110" r="138" stroke="url(#arcGrad1)" stroke-width="1"/>
-      <circle cx="845" cy="110" r="98" stroke="url(#arcGrad2)" stroke-width="1"/>
-      <circle cx="845" cy="110" r="58" stroke="#a855f7" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 5">
-        <animateTransform attributeName="transform" type="rotate" from="0 845 110" to="360 845 110" dur="48s" repeatCount="indefinite"/>
+      <!-- Outer static depth ring -->
+      <circle cx="825" cy="110" r="108" stroke="#a855f7" stroke-opacity="0.1" stroke-width="1"/>
+
+      <!-- Tilted 3D Ellipse 1 -->
+      <g transform="rotate(-24 825 110)">
+        <ellipse cx="825" cy="110" rx="92" ry="34" stroke="url(#ringGradA)" stroke-width="1.2"/>
+        <circle r="3" fill="#c084fc" filter="url(#softBlur)">
+          <animateMotion dur="9s" repeatCount="indefinite">
+            <mpath href="#orbitA"/>
+          </animateMotion>
+        </circle>
+      </g>
+
+      <!-- Tilted 3D Ellipse 2 -->
+      <g transform="rotate(32 825 110)">
+        <ellipse cx="825" cy="110" rx="80" ry="28" stroke="url(#ringGradB)" stroke-width="1.1" stroke-dasharray="4 4">
+          <animate attributeName="stroke-dashoffset" values="0;40" dur="8s" repeatCount="indefinite"/>
+        </ellipse>
+        <circle r="2.6" fill="#38bdf8" filter="url(#softBlur)">
+          <animateMotion dur="7s" repeatCount="indefinite" begin="-3.5s">
+            <mpath href="#orbitB"/>
+          </animateMotion>
+        </circle>
+      </g>
+
+      <!-- Tilted 3D Ellipse 3 (near-vertical meridian) -->
+      <g transform="rotate(78 825 110)">
+        <ellipse cx="825" cy="110" rx="74" ry="22" stroke="#818cf8" stroke-opacity="0.22" stroke-width="1"/>
+      </g>
+
+      <!-- Inner rotating dashed ring -->
+      <circle cx="825" cy="110" r="42" stroke="#a855f7" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="2 5">
+        <animateTransform attributeName="transform" type="rotate" from="0 825 110" to="360 825 110" dur="32s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="845" cy="110" r="3" fill="#a855f7" fill-opacity="0.55"/>
+
+      <!-- Pulsing core node -->
+      <circle cx="825" cy="110" r="6" fill="#a855f7" fill-opacity="0.22">
+        <animate attributeName="r" values="6;14;6" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0.28;0;0.28" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="825" cy="110" r="3.2" fill="#e9d5ff" filter="url(#softBlur)"/>
     </g>
 
-    <!-- Editorial content -->
+    <!-- Editorial content (identical clean layout) -->
     <text x="52" y="54" class="mono" font-size="11" font-weight="500" fill="#8b949e" letter-spacing="1.6">MUMBAI, INDIA  ·  B.SC. CS &amp; IIT MADRAS BS DATA SCIENCE</text>
 
     <text x="52" y="106" class="sans" font-size="44" font-weight="700" fill="#f0f6fc" letter-spacing="-1">Shivansh Dubey</text>
 
-    <rect x="52" y="121" width="56" height="2.5" rx="1.25" fill="url(#accentRule)"/>
+    <rect x="52" y="121" width="56" height="2.5" rx="1.25" fill="url(#accentRule)">
+      <animate attributeName="width" values="56;96;56" dur="8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    </rect>
 
     <text x="52" y="152" class="sans" font-size="16" font-weight="400" fill="#c9d1d9" letter-spacing="0.1">
       AI/ML &amp; Applied Systems Developer — RAG, LLMs, and Full-Stack Engineering
