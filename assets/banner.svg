@@ -1,4 +1,4 @@
-<svg width="960" height="300" viewBox="0 0 960 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shivansh Dubey — CS and Data Science Student, AI/ML and RAG Developer based in Mumbai, India">
+<svg width="960" height="220" viewBox="0 0 960 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shivansh Dubey — AI/ML &amp; Applied Systems Developer">
   <style>
     .sans {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -6,338 +6,90 @@
     .mono {
       font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
     }
-    .cursor {
-      animation: blink 1.05s steps(1, end) infinite;
-    }
-    .dashflow {
-      stroke-dasharray: 5 5;
-      animation: dashMove 12s linear infinite;
-    }
-    @keyframes blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-    @keyframes dashMove {
-      from { stroke-dashoffset: 60; }
-      to { stroke-dashoffset: 0; }
-    }
   </style>
 
   <defs>
-    <clipPath id="frameClip">
-      <rect x="1" y="1" width="958" height="298" rx="16"/>
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="959" height="219" rx="12"/>
     </clipPath>
 
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070a11"/>
-      <stop offset="52%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#130f26"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="60%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111322"/>
     </linearGradient>
 
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a855f7">
-        <animate attributeName="stop-color" values="#a855f7;#38bdf8;#6366f1;#a855f7" dur="10s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#3b82f6">
-        <animate attributeName="stop-color" values="#3b82f6;#a855f7;#22d3ee;#3b82f6" dur="10s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#38bdf8">
-        <animate attributeName="stop-color" values="#38bdf8;#6366f1;#a855f7;#38bdf8" dur="10s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
+    <radialGradient id="violetGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
 
-    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="68%" stop-color="#f3e8ff"/>
-      <stop offset="100%" stop-color="#c084fc"/>
-    </linearGradient>
+    <radialGradient id="slateGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
 
-    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#a855f7"/>
-      <stop offset="55%" stop-color="#6366f1"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.35"/>
     </linearGradient>
 
-    <linearGradient id="synapseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.85"/>
+    <linearGradient id="arcGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.04"/>
     </linearGradient>
 
-    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    <linearGradient id="arcGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.04"/>
     </linearGradient>
 
-    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
-      <stop offset="65%" stop-color="#6d28d9" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
-    </radialGradient>
-
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="0.9" fill="#475569" opacity="0.32"/>
+    <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/>
     </pattern>
-
-    <filter id="nodeGlow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <filter id="packetGlow" x="-150%" y="-150%" width="400%" height="400%">
-      <feGaussianBlur stdDeviation="2.2" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <!-- Neural graph paths for data-packet animation -->
-    <path id="p1" d="M624 80 C660 80, 672 74, 708 74"/>
-    <path id="p2" d="M624 80 C660 80, 672 108, 708 108"/>
-    <path id="p3" d="M624 114 C660 114, 672 74, 708 74"/>
-    <path id="p4" d="M624 114 C660 114, 672 108, 708 108"/>
-    <path id="p5" d="M624 114 C660 114, 672 142, 708 142"/>
-    <path id="p6" d="M624 148 C660 148, 672 108, 708 108"/>
-    <path id="p7" d="M624 148 C660 148, 672 142, 708 142"/>
-
-    <path id="q1" d="M708 74 C744 74, 756 91, 792 91"/>
-    <path id="q2" d="M708 108 C744 108, 756 91, 792 91"/>
-    <path id="q3" d="M708 108 C744 108, 756 134, 792 134"/>
-    <path id="q4" d="M708 142 C744 142, 756 134, 792 134"/>
-
-    <path id="r1" d="M792 91 C826 91, 840 112, 876 112"/>
-    <path id="r2" d="M792 134 C826 134, 840 112, 876 112"/>
   </defs>
 
-  <!-- Main clipped canvas -->
-  <g clip-path="url(#frameClip)">
-    <rect x="0" y="0" width="960" height="300" fill="url(#bgGrad)"/>
-    <rect x="0" y="42" width="960" height="232" fill="url(#dotGrid)"/>
+  <g clip-path="url(#clip)">
+    <!-- Base canvas -->
+    <rect width="960" height="220" fill="url(#bg)"/>
+    <rect width="960" height="220" fill="url(#subtleGrid)"/>
 
-    <!-- Ambient drifting glows -->
-    <circle cx="765" cy="130" r="210" fill="url(#glowPurple)">
-      <animate attributeName="cx" values="765;795;745;765" dur="14s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="130;115;148;130" dur="11s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="150" cy="80" r="170" fill="url(#glowCyan)">
-      <animate attributeName="cx" values="150;190;135;150" dur="16s" repeatCount="indefinite"/>
-    </circle>
+    <!-- Soft ambient lighting -->
+    <circle cx="820" cy="95" r="240" fill="url(#violetGlow)"/>
+    <circle cx="140" cy="20" r="180" fill="url(#slateGlow)"/>
 
-    <!-- Subtle circuit lines on left edge -->
-    <g stroke="#334155" stroke-width="1" opacity="0.45">
-      <path d="M0 108 H22 L32 118 V176 L22 186 H0"/>
-      <path d="M0 198 H16 L24 206 V236"/>
-      <circle cx="24" cy="236" r="2.2" fill="#38bdf8" opacity="0.8"/>
-      <circle cx="32" cy="142" r="2" fill="#a855f7" opacity="0.85"/>
+    <!-- Restrained architectural curves on the right -->
+    <g fill="none">
+      <circle cx="845" cy="110" r="138" stroke="url(#arcGrad1)" stroke-width="1"/>
+      <circle cx="845" cy="110" r="98" stroke="url(#arcGrad2)" stroke-width="1"/>
+      <circle cx="845" cy="110" r="58" stroke="#a855f7" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 5">
+        <animateTransform attributeName="transform" type="rotate" from="0 845 110" to="360 845 110" dur="48s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="845" cy="110" r="3" fill="#a855f7" fill-opacity="0.55"/>
     </g>
 
-    <!-- Faint diagonal scan shimmer -->
-    <rect x="0" y="-40" width="960" height="56" fill="url(#scanGrad)">
-      <animate attributeName="y" values="-56;320" dur="8.5s" repeatCount="indefinite"/>
-    </rect>
+    <!-- Editorial content -->
+    <text x="52" y="54" class="mono" font-size="11" font-weight="500" fill="#8b949e" letter-spacing="1.6">MUMBAI, INDIA  ·  B.SC. CS &amp; IIT MADRAS BS DATA SCIENCE</text>
 
-    <!-- Top Terminal HUD Bar -->
-    <rect x="0" y="0" width="960" height="42" fill="#0a0f1a" fill-opacity="0.9"/>
-    <line x1="0" y1="42" x2="960" y2="42" stroke="#1e293b" stroke-width="1"/>
+    <text x="52" y="106" class="sans" font-size="44" font-weight="700" fill="#f0f6fc" letter-spacing="-1">Shivansh Dubey</text>
 
-    <!-- Window traffic lights -->
-    <circle cx="26" cy="21" r="5" fill="#ff5f56"/>
-    <circle cx="44" cy="21" r="5" fill="#ffbd2e"/>
-    <circle cx="62" cy="21" r="5" fill="#27c93f"/>
+    <rect x="52" y="121" width="56" height="2.5" rx="1.25" fill="url(#accentRule)"/>
 
-    <!-- Terminal title -->
-    <text x="84" y="25" class="mono" font-size="11.5" fill="#94a3b8" letter-spacing="0.4">shivansh@mumbai:~/profile — zsh</text>
-
-    <!-- Status pill top-right -->
-    <rect x="748" y="10" width="188" height="22" rx="11" fill="#052e16" fill-opacity="0.55" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="763" cy="21" r="3.5" fill="#22c55e" opacity="0.8">
-      <animate attributeName="r" values="3.5;8;3.5" dur="2.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.8;0;0.8" dur="2.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="763" cy="21" r="3.5" fill="#4ade80"/>
-    <text x="774" y="24.5" class="mono" font-size="10" font-weight="600" fill="#86efac" letter-spacing="0.55">OPEN TO AI/ML &amp; COLLABS</text>
-
-    <!-- Vertical subtle divider -->
-    <line x1="566" y1="60" x2="566" y2="252" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
-
-    <!-- ================= LEFT PANE: IDENTITY & TECHIE INTRO ================= -->
-    <g>
-      <text x="48" y="88" class="mono" font-size="11.5" font-weight="600" fill="#38bdf8" letter-spacing="1.6">// HELLO, WORLD  ·  ABOUT ME</text>
-      <text x="48" y="141" class="sans" font-size="46" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.8">Shivansh Dubey</text>
-      <!-- Accent animated underline -->
-      <rect x="48" y="154" width="210" height="3.5" rx="1.75" fill="url(#accentBar)">
-        <animate attributeName="width" values="145;315;145" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
-      </rect>
-    </g>
-
-    <g>
-      <text x="48" y="187" class="mono" font-size="14" fill="#e2e8f0" letter-spacing="0.1">
-        <tspan fill="#a855f7" font-weight="700">&gt;_</tspan>
-        <tspan dx="6">CS &amp; Data Science · AI/ML &amp; RAG Systems</tspan>
-      </text>
-      <rect x="394" y="174" width="8.5" height="15" rx="1" fill="#a855f7" class="cursor"/>
-    </g>
-
-    <!-- Tech pills -->
-    <g>
-      <rect x="48" y="208" width="112" height="27" rx="6" fill="#1e1b4b" fill-opacity="0.78" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1"/>
-      <text x="104" y="225.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#e9d5ff">LLMs · RAG</text>
-
-      <rect x="170" y="208" width="152" height="27" rx="6" fill="#0f172a" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.52" stroke-width="1"/>
-      <text x="246" y="225.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#bae6fd">Python · Java · TS</text>
-
-      <rect x="332" y="208" width="144" height="27" rx="6" fill="#0f172a" fill-opacity="0.9" stroke="#6366f1" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="404" y="225.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#c7d2fe">IIT Madras BS DS</text>
-
-      <!-- Subtle metadata line -->
-      <text x="48" y="255" class="mono" font-size="10.5" fill="#64748b" letter-spacing="0.25">
-        <tspan fill="#94a3b8">LOC:</tspan> Mumbai, IN  <tspan fill="#334155">|</tspan>  <tspan fill="#94a3b8">CORE:</tspan> FastAPI · React · ChromaDB · Selenium
-      </text>
-    </g>
-
-    <!-- ================= RIGHT PANE: NEURAL/RAG TOPOLOGY + MINI CODE CARD ================= -->
-    <g>
-      <!-- Subtle backdrop panel for network -->
-      <rect x="590" y="57" width="334" height="122" rx="10" fill="#0b1020" fill-opacity="0.7" stroke="#1e293b" stroke-width="1"/>
-
-      <!-- Tiny layer labels -->
-      <text x="624" y="169" text-anchor="middle" class="mono" font-size="8.5" fill="#64748b" letter-spacing="0.8">INPUT</text>
-      <text x="708" y="169" text-anchor="middle" class="mono" font-size="8.5" fill="#64748b" letter-spacing="0.8">EMBED</text>
-      <text x="792" y="169" text-anchor="middle" class="mono" font-size="8.5" fill="#64748b" letter-spacing="0.8">RAG</text>
-      <text x="876" y="169" text-anchor="middle" class="mono" font-size="8.5" fill="#a855f7" letter-spacing="0.8">OUT</text>
-
-      <!-- Static synaptic connections -->
-      <g fill="none" stroke="url(#synapseGrad)" stroke-width="1.25" opacity="0.52">
-        <use href="#p1"/>
-        <use href="#p2"/>
-        <use href="#p3"/>
-        <use href="#p4"/>
-        <use href="#p5"/>
-        <use href="#p6"/>
-        <use href="#p7"/>
-        <use href="#q1"/>
-        <use href="#q2"/>
-        <use href="#q3"/>
-        <use href="#q4"/>
-        <use href="#r1"/>
-        <use href="#r2"/>
-      </g>
-
-      <!-- Animated flowing dash highlights -->
-      <g fill="none" stroke="#c084fc" stroke-width="1.2" opacity="0.4" class="dashflow">
-        <use href="#p4"/>
-        <use href="#q2"/>
-        <use href="#r1"/>
-      </g>
-
-      <!-- Glowing data packets traveling across layers -->
-      <g filter="url(#packetGlow)">
-        <circle r="2.6" fill="#38bdf8">
-          <animateMotion dur="2.6s" repeatCount="indefinite" begin="0s">
-            <mpath href="#p1"/>
-          </animateMotion>
-        </circle>
-        <circle r="2.6" fill="#38bdf8">
-          <animateMotion dur="3.0s" repeatCount="indefinite" begin="0.9s">
-            <mpath href="#p4"/>
-          </animateMotion>
-        </circle>
-        <circle r="2.4" fill="#818cf8">
-          <animateMotion dur="2.8s" repeatCount="indefinite" begin="0.4s">
-            <mpath href="#p7"/>
-          </animateMotion>
-        </circle>
-        <circle r="2.7" fill="#c084fc">
-          <animateMotion dur="2.3s" repeatCount="indefinite" begin="1.1s">
-            <mpath href="#q2"/>
-          </animateMotion>
-        </circle>
-        <circle r="2.5" fill="#a855f7">
-          <animateMotion dur="2.5s" repeatCount="indefinite" begin="0.2s">
-            <mpath href="#q3"/>
-          </animateMotion>
-        </circle>
-        <circle r="3" fill="#e9d5ff">
-          <animateMotion dur="2.0s" repeatCount="indefinite" begin="1.4s">
-            <mpath href="#r1"/>
-          </animateMotion>
-        </circle>
-        <circle r="2.6" fill="#38bdf8">
-          <animateMotion dur="2.4s" repeatCount="indefinite" begin="0.6s">
-            <mpath href="#r2"/>
-          </animateMotion>
-        </circle>
-      </g>
-
-      <!-- Network nodes -->
-      <g filter="url(#nodeGlow)">
-        <!-- Input layer -->
-        <circle cx="624" cy="80" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
-        <circle cx="624" cy="114" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
-        <circle cx="624" cy="148" r="5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
-
-        <!-- Embed layer -->
-        <circle cx="708" cy="74" r="5.5" fill="#0f172a" stroke="#818cf8" stroke-width="2"/>
-        <circle cx="708" cy="108" r="6" fill="#1e1b4b" stroke="#818cf8" stroke-width="2">
-          <animate attributeName="r" values="5.5;7.2;5.5" dur="3.2s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="708" cy="142" r="5.5" fill="#0f172a" stroke="#818cf8" stroke-width="2"/>
-
-        <!-- RAG layer -->
-        <circle cx="792" cy="91" r="6" fill="#1e1b4b" stroke="#a855f7" stroke-width="2.2">
-          <animate attributeName="r" values="5.5;7.4;5.5" dur="3.6s" begin="0.7s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="792" cy="134" r="5.8" fill="#0f172a" stroke="#a855f7" stroke-width="2"/>
-
-        <!-- Output node -->
-        <circle cx="876" cy="112" r="8.5" fill="#2e1065" stroke="#c084fc" stroke-width="2.2">
-          <animate attributeName="r" values="7.8;10;7.8" dur="2.8s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="876" cy="112" r="3.4" fill="#f3e8ff"/>
-      </g>
-
-      <!-- Mini profile.py code card -->
-      <rect x="590" y="189" width="334" height="69" rx="9" fill="#0a0f1c" fill-opacity="0.92" stroke="#1e293b" stroke-width="1"/>
-      <text y="209" class="mono" font-size="11">
-        <tspan x="608" fill="#c084fc">role</tspan><tspan x="652" fill="#64748b">=</tspan><tspan x="667" fill="#86efac">"AI / ML Developer"</tspan>
-      </text>
-      <text y="227" class="mono" font-size="11">
-        <tspan x="608" fill="#c084fc">focus</tspan><tspan x="652" fill="#64748b">=</tspan><tspan x="667" fill="#64748b">[</tspan><tspan fill="#86efac">"RAG"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#86efac">"LLMs"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#86efac">"Web-GIS"</tspan><tspan fill="#64748b">]</tspan>
-      </text>
-      <text y="245" class="mono" font-size="11">
-        <tspan x="608" fill="#c084fc">motto</tspan><tspan x="652" fill="#64748b">=</tspan><tspan x="667" fill="#38bdf8">"Learn. Build. Repeat."</tspan>
-      </text>
-    </g>
-
-    <!-- Bottom HUD Footer Bar -->
-    <rect x="0" y="272" width="960" height="28" fill="#080c15" fill-opacity="0.95"/>
-    <line x1="0" y1="272" x2="960" y2="272" stroke="#1e293b" stroke-width="1"/>
-    <text x="48" y="290" class="mono" font-size="10" fill="#64748b" letter-spacing="1.2">
-      <tspan fill="#a855f7">SHIVANSHDUBEYTECH</tspan>   //   CLINIQ · SCAMLENS · BIOMAP · MDFITNESS
-    </text>
-    <text x="912" y="290" text-anchor="end" class="mono" font-size="10" fill="#64748b" letter-spacing="1">
-      PROFILE.SYS · <tspan fill="#38bdf8">v2026.12</tspan>
+    <text x="52" y="152" class="sans" font-size="16" font-weight="400" fill="#c9d1d9" letter-spacing="0.1">
+      AI/ML &amp; Applied Systems Developer — RAG, LLMs, and Full-Stack Engineering
     </text>
 
-    <!-- Corner HUD reticles -->
-    <g stroke="#a855f7" stroke-width="1.6" stroke-opacity="0.55" fill="none">
-      <path d="M12 60 V49 H23"/>
-      <path d="M948 60 V49 H937"/>
-      <path d="M12 254 V265 H23"/>
-      <path d="M948 254 V265 H937"/>
-    </g>
+    <!-- Clean bottom separator & metadata -->
+    <line x1="52" y1="176" x2="908" y2="176" stroke="#21262d" stroke-width="1"/>
+
+    <text x="52" y="198" class="mono" font-size="11" fill="#8b949e" letter-spacing="0.3">
+      Python <tspan fill="#a855f7">·</tspan> FastAPI <tspan fill="#a855f7">·</tspan> ChromaDB <tspan fill="#a855f7">·</tspan> React <tspan fill="#a855f7">·</tspan> TypeScript <tspan fill="#a855f7">·</tspan> Java
+    </text>
+
+    <text x="908" y="198" text-anchor="end" class="mono" font-size="11" fill="#6e7681" letter-spacing="0.4">@shivanshdubeytech</text>
   </g>
 
-  <!-- Animated gradient outer border -->
-  <rect x="1" y="1" width="958" height="298" rx="16" stroke="url(#borderGrad)" stroke-width="1.6" fill="none"/>
+  <!-- Crisp 1px GitHub-native border -->
+  <rect x="0.5" y="0.5" width="959" height="219" rx="12" stroke="#30363d" stroke-width="1" fill="none"/>
 </svg>
