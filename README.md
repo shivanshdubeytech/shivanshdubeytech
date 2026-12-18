@@ -130,6 +130,44 @@ print(me.mindset())
 
 ---
 
+## 📊 Live Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shivanshdubeytech&bg_color=0d1117&color=a855f7&line=a855f7&point=e2e8f0&title_color=a855f7&area=false&hide_border=true&custom_title=Shivansh%20Dubey%27s%20Contribution%20Graph" width="100%" alt="Shivansh Dubey's Contribution Graph" />
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivanshdubeytech/shivanshdubeytech/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shivanshdubeytech/shivanshdubeytech/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/shivanshdubeytech/shivanshdubeytech/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+## 🏆 GitHub Stats & Trophies
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=shivanshdubeytech&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=a855f7&currStreakLabel=a855f7&sideLabels=e2e8f0&dates=94a3b8" height="175" alt="GitHub Streak Stats" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats-salesp07.vercel.app/api?username=shivanshdubeytech&show_icons=true&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=e2e8f0&bg_color=0d1117" height="175" alt="GitHub Stats" />
+&nbsp;
+<img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=shivanshdubeytech&layout=compact&theme=tokyonight&hide_border=true&title_color=a855f7&text_color=e2e8f0&bg_color=0d1117" height="175" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://trophy.ryglcloud.net/?username=shivanshdubeytech&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
+
+</div>
+
+---
+
 ## 🚀 Featured Projects
 
 <div align="center">
